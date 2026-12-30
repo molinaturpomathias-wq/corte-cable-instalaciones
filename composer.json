@@ -1,0 +1,7 @@
+{
+    "name": "taller/corte",
+    "description": "Actividad 07 - Corte de cable",
+    "license": "proprietary",
+    "require": {"php": ">=8.2", "ext-pdo_mysql": "*", "ext-mysqli": "*"},
+    "autoload": {"classmap": ["src/"]}
+}
